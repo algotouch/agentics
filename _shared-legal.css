@@ -1,0 +1,105 @@
+/* Shared styling for legal pages — AgentX by Quatro */
+@font-face { font-family: "FUP Galil"; src: url("/_assets/MQsEW3Eo5wp68tLrueezgzorZk.woff2") format("woff2"); font-display: swap; font-weight: 400; }
+@font-face { font-family: "FUP Galil"; src: url("/_assets/XY74fPdaEwh6IywJk6u7AaQY60.woff2") format("woff2"); font-display: swap; font-weight: 600; }
+@font-face { font-family: "FUP Galil"; src: url("/_assets/wuAnazEo12woHBHsvf2tv4zT8.woff2") format("woff2"); font-display: swap; font-weight: 700; }
+@font-face { font-family: "Inter"; src: url("/_assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2") format("woff2"); font-display: swap; font-weight: 400; }
+
+:root {
+  --accent: #FF462E;
+  --accent-light: #FF6B56;
+  --bg: #F5F4F3;
+  --bg-alt: #FFFFFF;
+  --bg-dark: #090909;
+  --text: #1E1E1E;
+  --text-muted: #5A5A5A;
+  --text-soft: #8A8A8A;
+  --text-light: #FFFFFF;
+  --border: #EAEAEA;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "FUP Galil", "Inter", -apple-system, sans-serif;
+  font-size: 17px; line-height: 1.7;
+  color: var(--text);
+  background: var(--bg);
+  direction: rtl; text-align: right;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.legal-nav {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 24px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.legal-nav-logo {
+  display: flex; align-items: center; gap: 10px;
+  font-weight: 800; font-size: 20px; letter-spacing: -0.02em; color: var(--text);
+}
+.legal-nav-mark {
+  width: 30px; height: 30px; border-radius: 8px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  display: grid; place-items: center;
+  color: #fff; font-weight: 800; font-size: 15px;
+  font-family: "Inter", sans-serif;
+  box-shadow: 0 4px 12px rgba(255,70,46,0.3);
+}
+.legal-nav-logo-sub { font-size: 10px; color: var(--text-soft); letter-spacing: 0.06em; text-transform: uppercase; display: block; margin-top: 2px; }
+.legal-back {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 10px 18px; border-radius: 999px;
+  background: var(--text); color: var(--text-light);
+  font-size: 14px; font-weight: 600;
+  transition: all 0.2s;
+}
+.legal-back:hover { background: var(--accent); text-decoration: none; }
+
+.legal-wrap {
+  max-width: 760px; margin: 60px auto; padding: 0 24px 80px;
+}
+.legal-eyebrow {
+  display: inline-block;
+  padding: 6px 14px; border-radius: 999px;
+  background: rgba(255,70,46,0.1); color: var(--accent);
+  font-size: 12px; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase; margin-bottom: 20px;
+}
+.legal-wrap h1 {
+  font-size: clamp(32px, 4.5vw, 52px);
+  font-weight: 800; letter-spacing: -0.03em; line-height: 1.1;
+  margin: 0 0 16px;
+}
+.legal-wrap .updated {
+  color: var(--text-soft); font-size: 14px; margin-bottom: 40px;
+}
+.legal-wrap h2 {
+  font-size: 22px; font-weight: 700; margin: 40px 0 12px;
+  color: var(--text); letter-spacing: -0.02em;
+}
+.legal-wrap h3 {
+  font-size: 18px; font-weight: 600; margin: 24px 0 8px; color: var(--text);
+}
+.legal-wrap p { color: var(--text-muted); margin: 0 0 14px; }
+.legal-wrap ul { padding-right: 22px; margin: 0 0 18px; }
+.legal-wrap li { color: var(--text-muted); margin-bottom: 8px; }
+.legal-wrap strong { color: var(--text); font-weight: 600; }
+.legal-wrap blockquote {
+  margin: 24px 0; padding: 16px 20px;
+  border-right: 3px solid var(--accent);
+  background: var(--bg-alt);
+  border-radius: 0 10px 10px 0;
+  font-size: 15px;
+}
+
+.legal-footer {
+  background: var(--bg-dark); color: var(--text-light);
+  padding: 40px 24px; text-align: center;
+  font-size: 14px;
+}
+.legal-footer a { color: var(--accent); }
